@@ -1,0 +1,5 @@
+{
+  "name": "CallInsight AI",
+  "description": "An intelligent dashboard for analyzing customer service call recordings to extract sentiment, satisfaction scores, and key insights.",
+  "requestFramePermissions": []
+}
